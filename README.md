@@ -4,101 +4,182 @@
 
 ## Information We Collect
 
-Lazy Weather does **not** collect, store, or share any personally identifiable information.
+Lazy Weather does **not collect or store personally identifiable information on its own servers**.
 
-The app may access the following **locally on your device** to function properly:
+However, the app may access or process certain information to function properly.
 
-- **Location data**
-  - Used only to fetch local weather information
-  - You can manually search for a location instead
-  - Location data is not stored on any server
+### Location Data
 
-- **App preferences**
-  - Theme preference (light or dark mode)
-  - Unit preference (metric or imperial)
-  - Saved locations
-  - Saved locally on your device
+Lazy Weather may access your device location if you grant permission.
 
-- **Notification settings**
-  - Used to schedule daily weather reminders
-  - Notifications are handled entirely on your device
+Location data is used only to:
+- Retrieve local weather information
+- Provide weather-based suggestions
 
-## How Information Is Used
+Location information is:
+- Processed temporarily to request weather data
+- **Not stored by Lazy Weather**
+- Controlled entirely by your device permissions
 
-Information is used solely to:
+You can disable location access at any time in your device settings and manually search for a location instead.
 
-- Display current and daily weather information
-- Provide weather-based suggestions (e.g. bring an umbrella, wear sunscreen)
-- Remember your app preferences
-- Send optional daily weather notifications
+### App Preferences
 
-No data is sold, shared, or transmitted to third parties.
+The app stores certain preferences **locally on your device**, including:
+
+- Theme preference (light or dark mode)
+- Unit preference (metric or imperial)
+- Saved locations
+- Notification preferences
+
+This information never leaves your device.
+
+### Notifications
+
+If enabled, Lazy Weather may schedule local notifications to provide daily weather reminders.
+
+Notification scheduling is handled entirely on your device.
+
+Lazy Weather does not store or transmit notification data externally.
+
+---
+
+## Advertising
+
+Lazy Weather displays **non-personalized advertisements** using a third-party advertising service.
+
+Advertising is provided through:
+
+- **Google AdMob (React Native Google Mobile Ads)**
+
+Non-personalized ads:
+- Do **not use advertising identifiers for personalization**
+- Are based only on contextual information such as general location or app content
+- Do not track user behavior across apps
+
+Google may still collect limited technical information such as:
+- Device information
+- IP address
+- Approximate location
+- Advertising performance metrics
+
+This data is processed according to **Google's own privacy policies**.
+
+Lazy Weather does not access or store this advertising data.
+
+---
 
 ## AI-Generated Weather Suggestions
-Lazy Weather may use a third-party artificial intelligence (AI) service to generate contextual weather-based suggestions (for example, “Bring an umbrella” or “Wear sunscreen”).
+
+Lazy Weather may generate contextual weather suggestions using third-party artificial intelligence (AI) services.
+
+AI processing may be provided by:
+
+- **Groq AI**
+- **Google Generative AI**
 
 When this feature is used:
-- Weather data and general location context may be transmitted securely to the AI provider
-- No personally identifiable information is intentionally collected or transmitted
+
+- Weather data and general location context may be transmitted securely to the AI service
+- No personally identifiable information is intentionally transmitted
 - AI responses are generated in real time
-- Lazy Weather does not store AI prompts or responses on its own servers
+- Lazy Weather does **not store AI prompts or responses**
 
-AI processing is performed by a third-party provider solely to generate suggestions within the app.
+AI requests are used solely to generate suggestions displayed in the app.
 
-## How Information is Used
-Information is used only to:
-- Display current and forecast weather information
-- Provide AI-generated weather suggestions
-- Remember your preferences
-- Deliver optional daily notifications
-- Lazy Weather does not sell user data.
+Users may disable AI-generated suggestions within the app settings.
 
-Limited information may be transmitted to third-party services strictly to provide weather forecasts and AI-generated suggestions.
+---
+
+## Error Logging and Diagnostics
+
+Lazy Weather uses a third-party service to monitor crashes and technical errors.
+
+Error reporting is provided by:
+
+- **Sentry**
+
+Sentry may collect limited technical diagnostic information, such as:
+
+- Crash reports
+- Device type
+- Operating system version
+- App version
+- Error logs
+- Anonymous performance metrics
+
+This information is used solely to:
+- Diagnose bugs
+- Improve app stability
+- Fix technical issues
+
+No personal information is intentionally collected through crash reporting.
+
+---
 
 ## Third-Party Services
 
-Lazy Weather uses third-party services only to retrieve weather and location data:
+Lazy Weather uses third-party services necessary for core functionality:
 
-- **Open-Meteo API** – weather forecasts
-- **Open-Meteo Geocoding API** – location search
-- **Google Generative AI API** – AI-generated weather suggestions
+- Weather API provider – retrieves weather forecasts
+- Groq AI – generates weather-based suggestions
+- Google Generative AI – generates weather-based suggestions
+- Google AdMob – displays non-personalized advertisements
+- Sentry – crash reporting and error diagnostics
 
-These services may process request data according to their own privacy policies. Lazy Weather does not control how third-party providers process data beyond what is necessary to fulfill app functionality.
-
-Lazy Weather does **not** use analytics, advertising SDKs, or tracking services.
+---
 
 ## Data Storage
 
-All preferences and saved locations are stored **locally on your device** using secure local storage.
+Lazy Weather does **not operate backend servers or databases**.
 
-Lazy Weather does not operate any backend servers or databases and does not retain user data.
+All app preferences and saved locations are stored **locally on your device**.
+
+Lazy Weather does not retain user data.
+
+---
 
 ## Data Sharing
 
-Lazy Weather does not sell, rent, or trade user data.
+Lazy Weather does **not sell, rent, or trade user data**.
 
-Data may be transmitted to third-party APIs solely to provide weather forecasts or AI-generated suggestions.
+Limited information may be transmitted to third-party services strictly to provide:
 
-## Children’s Privacy
+- Weather forecasts
+- AI-generated suggestions
+- Advertising
+- Error diagnostics
 
-Lazy Weather does not knowingly collect data from children under the age of 13.
+---
+
+## Children's Privacy
+
+Lazy Weather is not directed at children under the age of 13.
+
+The app does not knowingly collect personal information from children.
+
+---
 
 ## Your Choices
 
-You can:
+You can control your data by:
 
-- Disable location access at any time in your device settings
-- Disable notifications
-- Uninstall the app to remove all locally stored data
-- Toggle AI mode off to prevent sharing data with third party generative AIs
+- Disabling location access in your device settings
+- Turning off notifications
+- Disabling AI-generated suggestions in the app
+- Uninstalling the app to remove all locally stored data
+
+---
 
 ## Changes to This Policy
 
-This Privacy Policy may be updated from time to time. Any changes will be reflected on this page.
+This Privacy Policy may be updated from time to time. Updates will be reflected on this page with a revised date.
+
+---
 
 ## Contact
 
-If you have any questions about this Privacy Policy, you can contact:
+If you have any questions about this Privacy Policy, please contact:
 
 **Developer:** Lazy Weather  
 **Email:** lazyweatherapp@gmail.com
